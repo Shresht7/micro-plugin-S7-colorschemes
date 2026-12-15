@@ -2,6 +2,8 @@
 
 My colorschemes for the `micro` editor.
 
+![Screenshot](./screenshot.png)
+
 ## Installation
 
 1. Clone the repo into your micro plugins folder (`~/.config/micro/plug`)
