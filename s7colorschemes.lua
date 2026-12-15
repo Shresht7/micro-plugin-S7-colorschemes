@@ -10,5 +10,6 @@ local config = import("micro/config")
 
 -- Plugin Initialization
 function init()
-	-- Load colorscheme file here
+	-- Register colorschemes
+	config.AddRuntimeFile("s7colorschemes", config.RTColorscheme, "colorschemes/S7-Dark.micro")
 end
