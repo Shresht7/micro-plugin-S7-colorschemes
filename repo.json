@@ -1,0 +1,21 @@
+[
+    {
+        "Name": "s7colorschemes",
+        "Description": "My micro colorschemes",
+        "Tags": [
+            "color",
+            "colorscheme",
+            "themes"
+        ],
+        "Website": "https://github.com/Shresht7/micro-plugin-S7-colorschemes/",
+        "Versions": [
+            {
+                "Version": "0.1.0",
+                "Url": "https://github.com/Shresht7/micro-plugin-S7-colorschemes/archive/v0.1.0.zip",
+                "Require": {
+                    "micro": ">=2.0.0"
+                }
+            }
+        ]
+    }
+]
