@@ -2,6 +2,8 @@
 # Install: copy to ~/.config/micro/colorschemes/S7.micro
 # Activate: > set colorscheme S7
 
+# https://github.com/micro-editor/micro/blob/master/runtime/help/colors.md
+
 color-link default                  "default,"
 color-link color-column             "#282C34"
 color-link comment                  "italic #74737F"
@@ -35,7 +37,8 @@ color-link symbol                   "#AC885B"
 color-link symbol.brackets          "#ABB2BF"
 color-link symbol.operator          "#C678DD"
 color-link symbol.tag               "#AC885B"
-color-link tabbar                   "#F2F0EC,#2D2D2D"
+color-link tabbar                   "#21252C,#F2F0EC"
+color-link tabbar.active            "bold #21252C,#feac4d"
 color-link todo                     "#ffa947"
 color-link type                     "dim #ffd608"
 color-link type.keyword             "bold #e7453c"
