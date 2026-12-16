@@ -1,9 +1,3 @@
-# S7 - colorscheme for micro
-# Install: copy to ~/.config/micro/colorschemes/S7.micro
-# Activate: > set colorscheme S7
-
-# https://github.com/micro-editor/micro/blob/master/runtime/help/colors.md
-
 color-link default                  "default,"
 color-link color-column             "#282C34"
 color-link comment                  "italic #74737F"
